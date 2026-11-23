@@ -5523,3 +5523,25 @@ season,round,race_name,driver_id,constructor_id,qualifying_position,q1_time,q2_t
 2026,20,Brazilian Grand Prix,bottas,cadillac,20,1:33.774,,
 2026,20,Brazilian Grand Prix,perez,cadillac,21,1:34.509,,
 2026,20,Brazilian Grand Prix,bortoleto,audi,22,1:41.564,,
+2026,21,Las Vegas Grand Prix,antonelli,mercedes,1,1:34.684,1:35.086,1:33.893
+2026,21,Las Vegas Grand Prix,colapinto,alpine,10,1:35.930,1:34.982,1:35.314
+2026,21,Las Vegas Grand Prix,leclerc,ferrari,11,1:35.040,1:35.197,
+2026,21,Las Vegas Grand Prix,hamilton,ferrari,12,1:35.743,1:35.253,
+2026,21,Las Vegas Grand Prix,hulkenberg,audi,13,1:35.710,1:35.460,
+2026,21,Las Vegas Grand Prix,sainz,williams,14,1:35.588,1:35.641,
+2026,21,Las Vegas Grand Prix,bortoleto,audi,15,1:36.149,1:35.993,
+2026,21,Las Vegas Grand Prix,albon,williams,16,1:35.856,1:36.125,
+2026,21,Las Vegas Grand Prix,rafael_camara,haas,17,1:36.220,,
+2026,21,Las Vegas Grand Prix,perez,cadillac,18,1:37.383,,
+2026,21,Las Vegas Grand Prix,alonso,aston_martin,19,1:37.400,,
+2026,21,Las Vegas Grand Prix,max_verstappen,red_bull,2,1:35.264,1:34.394,1:34.151
+2026,21,Las Vegas Grand Prix,stroll,aston_martin,20,1:37.550,,
+2026,21,Las Vegas Grand Prix,bottas,cadillac,21,1:37.601,,
+2026,21,Las Vegas Grand Prix,bearman,haas,22,1:48.005,,
+2026,21,Las Vegas Grand Prix,russell,mercedes,3,1:34.664,1:34.617,1:34.224
+2026,21,Las Vegas Grand Prix,norris,mclaren,4,1:35.109,1:34.766,1:34.244
+2026,21,Las Vegas Grand Prix,hadjar,red_bull,5,1:35.413,1:35.064,1:34.592
+2026,21,Las Vegas Grand Prix,arvid_lindblad,rb,6,1:35.456,1:34.963,1:34.668
+2026,21,Las Vegas Grand Prix,piastri,mclaren,7,1:35.491,1:34.763,1:34.899
+2026,21,Las Vegas Grand Prix,lawson,rb,8,1:35.489,1:35.048,1:35.090
+2026,21,Las Vegas Grand Prix,gasly,alpine,9,1:35.718,1:34.559,1:35.105
