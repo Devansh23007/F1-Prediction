@@ -5546,6 +5546,14 @@ season,round,race_name,driver_id,constructor_id,qualifying_position,q1_time,q2_t
 2026,21,Las Vegas Grand Prix,bottas,cadillac,21,1:37.601,,
 2026,21,Las Vegas Grand Prix,bearman,haas,22,1:48.005,,
 2026,22,Qatar Grand Prix,russell,mercedes,1,,,
+2026,22,Qatar Grand Prix,antonelli,mercedes,2,,,
+2026,22,Qatar Grand Prix,norris,mclaren,3,,,
+2026,22,Qatar Grand Prix,piastri,mclaren,4,,,
+2026,22,Qatar Grand Prix,hadjar,red_bull,5,,,
+2026,22,Qatar Grand Prix,max_verstappen,red_bull,6,,,
+2026,22,Qatar Grand Prix,leclerc,ferrari,7,,,
+2026,22,Qatar Grand Prix,arvid_lindblad,rb,8,,,
+2026,22,Qatar Grand Prix,hamilton,ferrari,9,,,
 2026,22,Qatar Grand Prix,lawson,rb,10,,,
 2026,22,Qatar Grand Prix,bearman,haas,11,,,
 2026,22,Qatar Grand Prix,gasly,alpine,12,,,
@@ -5556,14 +5564,28 @@ season,round,race_name,driver_id,constructor_id,qualifying_position,q1_time,q2_t
 2026,22,Qatar Grand Prix,sainz,williams,17,,,
 2026,22,Qatar Grand Prix,albon,williams,18,,,
 2026,22,Qatar Grand Prix,alonso,aston_martin,19,,,
-2026,22,Qatar Grand Prix,antonelli,mercedes,2,,,
 2026,22,Qatar Grand Prix,stroll,aston_martin,20,,,
 2026,22,Qatar Grand Prix,bottas,cadillac,21,,,
 2026,22,Qatar Grand Prix,perez,cadillac,22,,,
-2026,22,Qatar Grand Prix,norris,mclaren,3,,,
-2026,22,Qatar Grand Prix,piastri,mclaren,4,,,
-2026,22,Qatar Grand Prix,hadjar,red_bull,5,,,
-2026,22,Qatar Grand Prix,max_verstappen,red_bull,6,,,
-2026,22,Qatar Grand Prix,leclerc,ferrari,7,,,
-2026,22,Qatar Grand Prix,arvid_lindblad,rb,8,,,
-2026,22,Qatar Grand Prix,hamilton,ferrari,9,,,
+2026,23,Abu Dhabi Grand Prix,hadjar,red_bull,1,1:24.544,1:24.110,1:23.956
+2026,23,Abu Dhabi Grand Prix,lawson,rb,10,1:25.375,1:25.053,1:25.219
+2026,23,Abu Dhabi Grand Prix,gasly,alpine,11,1:25.503,1:25.169,
+2026,23,Abu Dhabi Grand Prix,hulkenberg,audi,12,1:25.414,1:25.210,
+2026,23,Abu Dhabi Grand Prix,colapinto,alpine,13,1:25.738,1:25.320,
+2026,23,Abu Dhabi Grand Prix,bearman,haas,14,1:25.602,1:25.548,
+2026,23,Abu Dhabi Grand Prix,sainz,williams,15,1:26.051,1:25.801,
+2026,23,Abu Dhabi Grand Prix,bortoleto,audi,16,1:25.476,,
+2026,23,Abu Dhabi Grand Prix,albon,williams,17,1:26.102,,
+2026,23,Abu Dhabi Grand Prix,rafael_camara,haas,18,1:26.458,,
+2026,23,Abu Dhabi Grand Prix,alonso,aston_martin,19,1:26.513,,
+2026,23,Abu Dhabi Grand Prix,antonelli,mercedes,2,1:25.142,1:24.692,1:24.073
+2026,23,Abu Dhabi Grand Prix,stroll,aston_martin,20,1:26.810,,
+2026,23,Abu Dhabi Grand Prix,bottas,cadillac,21,1:26.851,,
+2026,23,Abu Dhabi Grand Prix,perez,cadillac,22,1:26.994,,
+2026,23,Abu Dhabi Grand Prix,russell,mercedes,3,1:24.965,1:24.495,1:24.160
+2026,23,Abu Dhabi Grand Prix,max_verstappen,red_bull,4,1:24.635,1:24.171,1:24.164
+2026,23,Abu Dhabi Grand Prix,piastri,mclaren,5,1:25.028,1:24.360,1:24.222
+2026,23,Abu Dhabi Grand Prix,hamilton,ferrari,6,1:25.000,1:24.578,1:24.225
+2026,23,Abu Dhabi Grand Prix,norris,mclaren,7,1:25.303,1:24.534,1:24.309
+2026,23,Abu Dhabi Grand Prix,leclerc,ferrari,8,1:24.980,1:24.648,1:24.390
+2026,23,Abu Dhabi Grand Prix,arvid_lindblad,rb,9,1:25.171,1:24.713,1:24.966

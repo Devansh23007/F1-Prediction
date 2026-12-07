@@ -113,6 +113,7 @@ rank_mae,spearman,winner_hit,top3_hits,exact_podium,top10_hits,model,race_id,sea
 5.454545454545454,0.4150197628458499,1,1,0,7,Grid order (baseline),2026_20,2026,Brazilian Grand Prix
 5.0,0.4274421230942971,1,2,0,7,Grid order (baseline),2026_21,2026,Las Vegas Grand Prix
 2.1818181818181817,0.8441558441558443,0,2,0,9,Grid order (baseline),2026_22,2026,Qatar Grand Prix
+2.6363636363636362,0.8170525127046867,0,1,0,8,Grid order (baseline),2026_23,2026,Abu Dhabi Grand Prix
 6.3,0.10977443609022557,0,2,0,5,Combined Elo (baseline),2022_01,2022,Bahrain Grand Prix
 3.8,0.6511278195488721,0,2,0,8,Combined Elo (baseline),2022_02,2022,Saudi Arabian Grand Prix
 4.8,0.3789473684210526,0,0,0,8,Combined Elo (baseline),2022_03,2022,Australian Grand Prix
@@ -227,6 +228,7 @@ rank_mae,spearman,winner_hit,top3_hits,exact_podium,top10_hits,model,race_id,sea
 2.5454545454545454,0.8498023715415021,0,1,0,9,Combined Elo (baseline),2026_20,2026,Brazilian Grand Prix
 4.181818181818182,0.6589497459062676,1,1,0,7,Combined Elo (baseline),2026_21,2026,Las Vegas Grand Prix
 2.1818181818181817,0.8633540372670809,0,2,0,9,Combined Elo (baseline),2026_22,2026,Qatar Grand Prix
+2.727272727272727,0.803500846979108,1,2,0,8,Combined Elo (baseline),2026_23,2026,Abu Dhabi Grand Prix
 4.4,0.4270676691729323,1,2,0,8,Grid + learned correction,2022_01,2022,Bahrain Grand Prix
 2.9,0.7984962406015037,0,2,0,8,Grid + learned correction,2022_02,2022,Saudi Arabian Grand Prix
 4.1,0.4796992481203006,1,2,0,7,Grid + learned correction,2022_03,2022,Australian Grand Prix
@@ -341,3 +343,4 @@ rank_mae,spearman,winner_hit,top3_hits,exact_podium,top10_hits,model,race_id,sea
 3.090909090909091,0.8091473743647659,1,1,0,9,Grid + learned correction,2026_20,2026,Brazilian Grand Prix
 4.545454545454546,0.593450028232637,1,1,0,7,Grid + learned correction,2026_21,2026,Las Vegas Grand Prix
 2.090909090909091,0.8633540372670809,0,2,0,9,Grid + learned correction,2026_22,2026,Qatar Grand Prix
+2.8181818181818183,0.7989836250705817,0,1,0,8,Grid + learned correction,2026_23,2026,Abu Dhabi Grand Prix
